@@ -1,0 +1,16 @@
+Установка:
+1. Создаем проект Symfony composer create-project symfony/framework-standard-edition AlexandrLessBundels
+2. Заходим в каталог src и клонируем этот репозиторий
+3. Заходим в файл composer.json который находится в !!!корне проекта!!! , находим 
+    "autoload": {
+        "psr-4": {
+            "AppBundle\\": "src/AppBundle"
+        },
+    и добавляем 
+    "autoload": {
+        "psr-4": {
+            "AppBundle\\": "src/AppBundle",
+            "AlexandrLex\\FrontendBundle\\": "src/AlexandrLessBundels/FrontendBundle"
+        },
+ 
+
