@@ -1,6 +1,6 @@
 Установка:
 1. Создаем проект Symfony composer create-project symfony/framework-standard-edition AlexandrLessBundels
-2. Заходим в каталог src и клонируем этот репозиторий
+2. Заходим в каталог src и клонируем этот репозиторий (git clone git@github.com:AlexandrLex/FrontedBundle.git AlexandrLessBundels)
 3. Заходим в файл composer.json который находится в !!!корне проекта!!! , находим 
   
  "autoload": {
@@ -22,5 +22,5 @@
    ...
    new \AlexandrLex\FrontendBundle\FrontendBundle(),
  ];
- 
 
+composer install
